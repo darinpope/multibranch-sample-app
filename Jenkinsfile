@@ -15,6 +15,7 @@ pipeline {
         junit(
           allowEmptyResults: true, 
           testResults: '**/build/test-results/test/*.xml'
+	  echo $PWD
         )
     }
   }
