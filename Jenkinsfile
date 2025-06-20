@@ -11,7 +11,7 @@ pipeline {
 
     stage('for the fix branch') {
       when {
-        branch 'fix-*'
+        branch 'fix-123'
       }
       steps {
         sh '''
@@ -22,7 +22,7 @@ pipeline {
 
     stage('for the PR') {
       when {
-        branch 'PR-*'
+        branch 'PR-123'
       }
       steps {
         echo "this runs only for the PRs"
