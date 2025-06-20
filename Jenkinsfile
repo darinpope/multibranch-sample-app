@@ -1,14 +1,11 @@
 pipeline {
-  
   agent { label "dev" };
   stages {
-    
     stage('Hello') {
       steps {
         echo "hello"
       }
     }
-
     stage('for the fix branch') {
       when {
         branch 'fix-123'
