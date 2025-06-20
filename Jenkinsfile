@@ -9,12 +9,10 @@ pipeline {
     }
     stage('for the fix branch') {
       when {
-        branch 'fix-123'
-      }
+                branch 'fix-123' // Only run this stage for the 'fix-123' branch
+            }
       steps {
-        sh '''
-        cat README.md
-        '''
+        echo "this runs only for the fix-123"
       }
     }
 
