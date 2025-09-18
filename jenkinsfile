@@ -1,0 +1,21 @@
+pipeline {
+  agent any
+
+  stages {
+    stage('Build & Test') {
+      steps {
+        checkout scm
+        sh 'echo Building...'
+        sh 'echo Testing...'
+      }
+    }
+    stage('Deploy') {
+      when {
+        branch 'main'
+      }
+      steps {
+        sh 'echo Deploying from main'
+      }
+    }
+  }
+}
